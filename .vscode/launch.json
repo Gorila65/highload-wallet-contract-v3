@@ -23,20 +23,6 @@
             "request": "launch",
             "type": "extensionHost"
         },
-
-    {
-        "args": [
-            "--extensionDevelopmentPath=${workspaceFolder}"
-        ],
-        "name": "Launch Extension",
-        "outFiles": [
-            "${workspaceFolder}/out/**/*.js"
-        ],
-        "preLaunchTask": "npm",
-        "request": "launch",
-        "type": "extensionHost"
-    },
-
         {
             "type": "pwa-msedge",
             "name": "Launch Microsoft Edge",
@@ -44,9 +30,9 @@
             "runtimeArgs": [
                 "--remote-debugging-port=9222"
             ],
-            "url": "c:\\Users\\37063\\.vscode-insiders\\extensions\\ms-edgedevtools.vscode-edge-devtools-2.1.8\\out\\startpage\\index.html", // Provide your project's url to finish configuring
+            "url": "http://localhost:8080",
             "presentation": {
-                "hidden": true
+                "hidden": false
             }
         },
         {
@@ -57,18 +43,9 @@
                 "--headless",
                 "--remote-debugging-port=9222"
             ],
-            "url": "c:\\Users\\37063\\.vscode-insiders\\extensions\\ms-edgedevtools.vscode-edge-devtools-2.1.8\\out\\startpage\\index.html", // Provide your project's url to finish configuring
+            "url": "http://localhost:8080",
             "presentation": {
-                "hidden": true
-            }
-        },
-        {
-            "type": "vscode-edge-devtools.debug",
-            "name": "Open Edge DevTools",
-            "request": "attach",
-            "url": "c:\\Users\\37063\\.vscode-insiders\\extensions\\ms-edgedevtools.vscode-edge-devtools-2.1.8\\out\\startpage\\index.html", // Provide your project's url to finish configuring
-            "presentation": {
-                "hidden": true
+                "hidden": false
             }
         }
     ],
@@ -76,15 +53,13 @@
         {
             "name": "Launch Edge Headless and attach DevTools",
             "configurations": [
-                "Launch Microsoft Edge in headless mode",
-                "Open Edge DevTools"
+                "Launch Microsoft Edge in headless mode"
             ]
         },
         {
             "name": "Launch Edge and attach DevTools",
             "configurations": [
-                "Launch Microsoft Edge",
-                "Open Edge DevTools"
+                "Launch Microsoft Edge"
             ]
         }
     ]
